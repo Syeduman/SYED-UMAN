@@ -74,45 +74,11 @@ const SyedUman = {
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=syeduman&theme=nord&bg_color=0a66c2&text_color=ffffff&border_color=0a66c2&show_icons=true&hide_border=false&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=syeduman&theme=nord&bg_color=0a66c2&text_color=ffffff&border_color=0a66c2&hide_border=false&layout=compact)
-
-</div>
+---
 
 ---
 
-## 🔥 Streak Statistics
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=syeduman&theme=nord&background=0a66c2&border=0a66c2&currStreakLabel=ffffff&dates=ffffff)](https://github.com/syeduman)
-
-</div>
-
 ---
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![Trophy](https://github-profile-trophy.vercel.app/?username=syeduman&theme=nord&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/syeduman)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=syeduman&bg_color=0a66c2&color=ffffff&line=0a66c2&point=ffffff&area=true&hide_border=true)
-
-</div>
 
 ---
 
