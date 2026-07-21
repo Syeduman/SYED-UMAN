@@ -56,19 +56,6 @@ const SyedUman = {
 
 ---
 
-### 2. **Digital Logic Design & Systems**
-```
-┌─ DLD Labs & Projects ──────────────────────┐
-│ Subject         | Digital Logic Design      │
-│ Course Code     | CC220                     │
-│ Focus Areas     | K-maps, Circuits, Logic   │
-│ Status          | In Progress               │
-└───────────────────────────────────────────┘
-```
-**Skills Developed:** Circuit design, logic optimization, problem-solving with hardware concepts
-
----
-
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
