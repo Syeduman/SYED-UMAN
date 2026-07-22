@@ -1,111 +1,28 @@
-![Waving Banner](https://capsule-render.vercel.app/api?type=waving&height=300&text=SYED%20UMAN&desc=BSCS%20Student%20%7C%20Speed%20Programmer%20%7C%20Bug%20Hunter&descSize=20&color=0a66c2&textColor=ffffff&animation=twinkling)
+# 💫 About Me:
+## About Me<br><br>🔭 I'm currently working on improving my C++ programming skills through projects and hands-on practice.<br><br>🚀 Fast learner, project builder, and passionate problem solver who enjoys turning ideas into working applications.<br><br>🐛 I enjoy debugging, finding bugs, and understanding how software works behind the scenes.<br><br>👯 I'm looking to collaborate on beginner-friendly coding projects and open-source contributions.<br><br>🤝 I'm looking for help with Data Structures, Algorithms, software development, and writing clean, efficient code.<br><br>🌱 I'm currently learning C++, Object-Oriented Programming, Python, and problem-solving techniques.<br><br>🧠 I aspire to learn Artificial Intelligence, Machine Learning, and modern software development technologies.<br><br>💼 I'm actively exploring internship and entry-level opportunities to gain real-world experience and grow as a developer.<br><br>💬 Ask me about C++, Programming Fundamentals, beginner projects, and my coding journey.<br><br>⚡ Fun fact: Every day I try to learn something new and turn it into a coding project.<br><br>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0a66c2&center=true&vCenter=true&width=600&lines=Speed+Programmer+%E2%9A%A1;Bug+Hunting+Enthusiast+🐛;Language+Programming+Starter+💻;Always+Learning%2C+Always+Growing+🚀" alt="Typing SVG" />
-</h3>
 
-<div align="center">
+## 🌐 Socials:
+[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/syed uman ) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/syed uman ) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/syed_uman11) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/syeduman/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@syed_uman11) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@uman bukhari) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:umanbukhari92@gmail.com) 
 
-[![Profile Views](https://komarev.com/ghpvc/?username=syeduman&label=PROFILE%20VIEWS&color=0a66c2&style=flat-square)](https://github.com/syeduman)
-[![GitHub Followers](https://img.shields.io/github/followers/syeduman?label=FOLLOWERS&color=0a66c2&style=flat-square&logo=github)](https://github.com/syeduman?tab=followers)
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=syed uman&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=syed uman&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=syed uman&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-</div>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
----
-
-## 👤 Who I Am
-
-```typescript
-const SyedUman = {
-  title: "BSCS Student | Speed Programmer | Bug Hunter",
-  currentRole: "Full-time Learner",
-  location: "Gujranwala, Pakistan",
-  education: "BSCS-B Program (Roll No. 25020020067)",
-  expertise: [
-    "Speed Programming",
-    "Competitive Programming",
-    "Bug Hunting & Debugging",
-    "Language Fundamentals"
-  ],
-  techStack: ["C++", "Programming Fundamentals", "Digital Logic Design", "Problem Solving"],
-  launchedProjects: [
-    "C++ Programming Assignments",
-    "Digital Logic Design Labs",
-    "Algorithm Implementation Projects"
-  ],
-  certifications: ["BSCS Program (In Progress)"],
-  currentStatus: "🎓 Pursuing BSCS Degree",
-  openTo: ["Internships", "Competitive Programming", "Open Source Contributions"]
-};
-```
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=syed uman&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=syed uman&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🚀 Featured Projects
+  ## 💰 You can help me by Donating
+  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/buy me a mocha coffee) 
 
-### 1. **C++ Programming Fundamentals**
-```
-┌─ C++ Core Programming ─────────────────────┐
-│ Language        | C++                       │
-│ Focus           | Speed Programming         │
-│ Repository      | Programming Labs & Tasks  │
-│ Status          | In Progress               │
-└───────────────────────────────────────────┘
-```
-**Skills Developed:** Algorithm implementation, debugging, competitive programming strategies
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-![C++](https://skillicons.dev/icons?i=cpp)
-
-### 🔧 Tools & Technologies
-![Git](https://skillicons.dev/icons?i=git)
-![VS Code](https://skillicons.dev/icons?i=vscode)
-![Linux](https://skillicons.dev/icons?i=linux)
-
-### 📚 Currently Learning
-- Advanced C++ Concepts
-- Digital Logic Design Fundamentals
-- Competitive Programming Techniques
-- Problem Solving Algorithms
-
----
-
----
-
----
-
----
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&label=LinkedIn)](https://www.linkedin.com/in/syeduman/)
-[![Email](https://img.shields.io/badge/Email-0a66c2?style=for-the-badge&logo=gmail&logoColor=white&label=Email)](mailto:umanbukhari92@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0a66c2?style=for-the-badge&logo=github&logoColor=white&label=GitHub)](https://github.com/syeduman)
-
-</div>
-
----
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=200&section=footer&text=Let's%20Code%20%26%20Learn%20Together&desc=Happy%20Coding!%20%F0%9F%92%BB&color=0a66c2&textColor=ffffff&animation=twinkling)
-
-</div>
-
----
-
-<div align="center">
-
-**⭐ If you find my work interesting, feel free to star my repositories and connect with me!**
-
-*Last Updated: 2026 | Made with ❤️ by Syed Uman*
-
-</div>
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
