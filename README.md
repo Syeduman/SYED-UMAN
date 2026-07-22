@@ -1,28 +1,69 @@
-# 💫 About Me:
-🔭 I'm currently working on improving my C++ programming skills through projects and hands-on practice.<br><br>🚀 Fast learner, project builder, and passionate problem solver who enjoys turning ideas into working applications.<br><br>🐛 I enjoy debugging, finding bugs, and understanding how software works behind the scenes.<br><br>👯 I'm looking to collaborate on beginner-friendly coding projects and open-source contributions.<br><br>🤝 I'm looking for help with Data Structures, Algorithms, software development, and writing clean, efficient code.<br><br>🌱 I'm currently learning C++, Object-Oriented Programming, Python, and problem-solving techniques.<br><br>🧠 I aspire to learn Artificial Intelligence, Machine Learning, and modern software development technologies.<br><br>💼 I'm actively exploring internship and entry-level opportunities to gain real-world experience and grow as a developer.<br><br>💬 Ask me about C++, Programming Fundamentals, beginner projects, and my coding journey.<br><br>⚡ Fun fact: Every day I try to learn something new and turn it into a coding project.<br><br>
+```md
+# 👋 Hi, I'm Syed Uman
 
+### 🚀 Aspiring Software Developer | C++ Programmer | Future AI & ML Enthusiast
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/syed uman ) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/syed uman ) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/syed_uman11) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/syeduman/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@syed_uman11) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@uman bukhari) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:umanbukhari92@gmail.com) 
+I'm a passionate self-learner focused on building real projects, improving my problem-solving skills, and growing as a software developer.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=syed uman&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=syed uman&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=syed uman&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 💫 About Me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 🔭 Currently improving my C++ skills through projects and hands-on practice.
+- 🚀 Fast learner, project builder, and passionate problem solver.
+- 🐛 Bug hunter who enjoys debugging and understanding how software works.
+- 🌱 Currently learning C++, Object-Oriented Programming, Python, and problem-solving.
+- 🧠 Interested in Artificial Intelligence, Machine Learning, and modern software development.
+- 🤝 Looking to collaborate on beginner-friendly projects and open-source contributions.
+- 💼 Actively exploring internship and entry-level opportunities.
+- 📚 Improving my Data Structures, Algorithms, and clean coding skills.
+- 💬 Ask me about C++, Programming Fundamentals, and beginner programming projects.
+- ⚡ Fun Fact: Every day I try to learn something new and turn it into a coding project.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=syed uman&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 🎯 Current Goals
+
+- Master C++ and OOP
+- Learn Data Structures & Algorithms
+- Become proficient in Python
+- Build impactful projects
+- Explore AI & Machine Learning
+- Contribute to Open Source
+- Land a Software Development Internship
+
+## 🚀 Featured Projects
+
+- 🍔 Food Delivery Management System
+- 🚔 Crime Record Management System
+- 🏦 Banking Management System
+- 📚 Student Management System
+
+## 🌐 Connect With Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syed_uman11)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syeduman)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umanbukhari92@gmail.com)
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+
+![](https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true)
+
+## ✍️ Developer Quote
+
+> "Code. Learn. Build. Repeat."
 
 ---
-[![](https://komarev.com/ghpvc/?username=syed uman&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/buy me a mocha coffee) 
+### 👀 Profile Views
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blueviolet)
+
+⭐ Thanks for visiting my profile. Feel free to check out my repositories and follow my coding journey!
+```
